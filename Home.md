@@ -15,3 +15,4 @@
   * ``?\n`` przed rozłączeniem gracza
   * ``[slowo_zgadniete_przez_innego_gracza]\n`` ``[liczba_punktow]\n`` ``?\n`` w 3 wiadomościach na początku następnej rundy, gdy inny gracz zgadnie słowo
 - nie odsyłam nic po 10 rundach
+- przy wysyłaniu wiadomości w formacie innym niż wyżej wiadomości mogą nie działać
