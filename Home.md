@@ -13,4 +13,5 @@
   * ``!\n`` gdy litera/słowo niepoprawne
   * ``#\n`` gdy gracz został zignorowany
   * ``?\n`` przed rozłączeniem gracza
-  * ``w 3`` wiadomościach [slowo_zgadniete_przez_innego_gracza]\n [liczba_punktow]\n ?\n gdy inny gracz zgadnie słowo
+  * ``[slowo_zgadniete_przez_innego_gracza]\n`` ``[liczba_punktow]\n`` ``?\n`` w 3 wiadomościach na początku następnej rundy, gdy inny gracz zgadnie słowo
+- nie odsyłam nic po 10 rundach
