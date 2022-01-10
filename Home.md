@@ -3,6 +3,7 @@
 ## Ogólne zasady działania serwera
 - żeby zalogować się na serwer należy wysłać mi wygenerowany słownik ze skryptu [generator_hasel.py](https://github.com/misss13/Zgadnij_Slowo/blob/main/generator_hasel.py)
 - login i hasło przyjmowane są w 2 osobnych wiadomościach w formacie ``[login]\n`` ``[haslo]\n``
+  * jeśli przekroczono limit odbytych gier nie nastąpi zalogowanie, ilość odbytych gier -> [tutaj](http://balalaika.ct8.pl)
 - serwer obsługuje również znaki ``\0`` odpowiada tylko ``\n``
 - po poprawnym zalogowaniu serwer odsyła ``+1\n`` w przeciwnym razie ``-\n`` (nie można się zalogować będąc w kolejce)
 - serwer rozsyła wszystkim graczom w grze wiadomość z podpowiedziami do słowa w formacie ciągu 0 i 1, np ``111111\n`` wylosowano słowo ananas
